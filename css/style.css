@@ -14,3 +14,29 @@ nav ul {
   margin: 0;
   padding: 0;
 }
+.layout {
+  display: grid;
+  grid-template-columns: 12rem 16rem 1fr;
+  min-height: 80vh;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  text-decoration: none;
+  color: inherit;
+}
+
+nav a:hover,
+nav a.actif {
+  text-decoration: underline;
+}
+
+.projets {
+  border-left: 1px solid #111;
+  padding: 1rem 2rem;
+}
