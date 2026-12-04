@@ -1,13 +1,26 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="css/style.css"
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nom Prénom</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <script>
+    (function () {
+      var langues = navigator.languages && navigator.languages.length
+        ? navigator.languages
+        : [navigator.language || 'en'];
+      var cible = '/eng/';
+      for (var i = 0; i < langues.length; i++) {
+        var code = langues[i].slice(0, 2).toLowerCase();
+        if (code === 'fr') { cible = '/fr/'; break; }
+        if (code === 'en') { cible = '/eng/'; break; }
+      }
+      window.location.replace(cible);
+    })();
+  </script>
 </head>
 <body>
-    <h1>Portfolio.</h1>
-    <p>Architecture, researchs and publications.</p>
+  <p><a href="/fr/">Français</a> — <a href="/eng/">English</a></p>
 </body>
 </html>
