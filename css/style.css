@@ -62,3 +62,36 @@ nav a.actif {
   border-left: 1px solid var(--texte);
   padding: 1rem 2rem;
 }
+
+.categories a.actif {
+  background: var(--texte);
+  color: var(--fond);
+  padding: 0.1rem 0.4rem;
+}
+
+.projets a.actif::before {
+  content: "→ ";
+}
+
+.calques {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.calque {
+  position: absolute;
+  width: 18rem;
+  opacity: 0.6;
+  mix-blend-mode: multiply;
+  pointer-events: auto;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.calque.deplacement {
+  cursor: grabbing;
+}
