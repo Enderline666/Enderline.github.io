@@ -1,19 +1,41 @@
+@font-face {
+  font-family: "BBB Karrik";
+  src: url("/fonts/BBB_Karrik.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --fond: #000000;
+  --texte: #f2f0e6;
+}
+
 body {
   margin: 0;
-  font-family: sans-serif;
-  background: #f2f0ea;
-  color: #111;
+  background: var(--fond);
+  color: var(--texte);
+  font-family:Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+body {
+  font-family: "BBB Karrik", Helvetica, Arial, sans-serif;
+}
+
+h1, h2, h3, nav {
+  font-family: Helvetica, Arial, sans-serif;
+}
+
+a {
+  color: inherit;
 }
 
 header, nav, main {
   padding: 1rem 2rem;
 }
 
-nav ul {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
 .layout {
   display: grid;
   grid-template-columns: 12rem 16rem 1fr;
@@ -37,6 +59,6 @@ nav a.actif {
 }
 
 .projets {
-  border-left: 1px solid #111;
+  border-left: 1px solid var(--texte);
   padding: 1rem 2rem;
 }
